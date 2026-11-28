@@ -1,0 +1,7 @@
+starlette==0.14.2
+uvicorn==0.15.0
+pydantic==1.10.13
+python-dotenv==1.0.1
+httpx==0.23.3
+websockets==10.4
+apscheduler==3.10.4
